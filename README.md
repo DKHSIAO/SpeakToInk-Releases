@@ -1,6 +1,6 @@
-## SpeakToInk 0.4.1 · 公開測試版
+## SpeakToInk 0.4.2 · 公開測試版
 
-[下載 Mac（Apple Silicon）](https://github.com/DKHSIAO/SpeakToInk-Releases/releases/download/v0.4.1/SpeakToInk-0.4.1-Mac-arm64.dmg)　｜　[下載 Windows x64](https://github.com/DKHSIAO/SpeakToInk-Releases/releases/download/v0.4.1/SpeakToInk-0.4.1-Windows-x64.exe)
+[下載 Mac（Apple Silicon）](https://github.com/DKHSIAO/SpeakToInk-Releases/releases/download/v0.4.2/SpeakToInk-0.4.2-Mac-arm64.dmg)　｜　[下載 Windows x64](https://github.com/DKHSIAO/SpeakToInk-Releases/releases/download/v0.4.2/SpeakToInk-0.4.2-Windows-x64.exe)
 
 首次使用需連網取得約 2.3 GB 的 Whisper Small 和 Qwen3 1.7B 模型。預留 7 GB 空間。不需要另購 AI 訂閱或輸入 API 金鑰。安裝後可離線辨識中文及整理文字。
 
@@ -11,11 +11,9 @@
 - 在空白文件按 F8，說完再按 F8。Mac 可能需配合 fn。可改為右側 Option 或其他設定。請避免與其他工具重複綁定。
 - 自動貼上會覆寫剪貼簿。錄音及整理期間請留在原欄位，請勿在密碼欄或終端機使用。送出前請核對文字。歷史紀錄只留在本次工作階段。
 
-### 更新通知
-本版會顯示離線功能是否可用，準備完成後會隱藏下載按鈕。可直接勾選「有新版本時通知我」。啟動時及執行中每四小時向 GitHub 檢查新版，提醒後由你決定是否下載。可至「離線使用與更新」停用或立即檢查。不會把語音或字典傳給更新服務。
+### 程式內更新
+0.4.1 和更早版本請先手動安裝本版。從 0.4.2 開始，有新版時按「立即更新」，程式會直接下載、驗證簽章和檔案、安裝並重新開啟。更新不需開啟瀏覽器。若要保留個人字典，更新前請另存。未儲存的工作內容和暫存歷史會隨著程式結束清空。
 
-0.4.0 使用者可到「模型與更新」點選「立即檢查新版」。
+請將 Mac 版放在有寫入權限的「應用程式」資料夾，勿直接在 DMG 內使用。Windows 版若日後需更換執行環境，須使用完整安裝程式。這次更新不需重新下載已驗證的 AI 模型。
 
-0.3.0 使用者可直接安裝本版，或於舊版更新設定填入下列來源後儲存並檢查。
-
-`https://raw.githubusercontent.com/DKHSIAO/SpeakToInk-Releases/main/latest.json`
+「離線使用與更新」可手動檢查或關閉通知。開啟時會在啟動及使用中每四小時檢查版本，不會把語音、字典或歷史傳給更新服務。
