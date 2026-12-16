@@ -1,1 +1,1 @@
-{"version":"0.4.0","notes":"全新首頁、模型管理、錄音音量顯示與線上更新提醒。Mac 初次使用需準備本機模型。","mac":"https://github.com/DKHSIAO/SpeakToInk-Releases/releases/tag/v0.4.0","windows":"https://github.com/DKHSIAO/SpeakToInk-Releases/releases/tag/v0.4.0"}
+{"version": "0.4.1", "notes": "現在可以直接查看離線語音是否可用，並選擇是否接收更新通知。已準備好的語音功能不需重新下載。", "mac": "https://github.com/DKHSIAO/SpeakToInk-Releases/releases/tag/v0.4.1", "windows": "https://github.com/DKHSIAO/SpeakToInk-Releases/releases/tag/v0.4.1"}
