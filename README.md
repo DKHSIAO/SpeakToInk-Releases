@@ -1,6 +1,10 @@
-## SpeakToInk 0.4.2 · 公開測試版
+## SpeakToInk 0.4.3 · 公開測試版
 
-[下載 Mac（Apple Silicon）](https://github.com/DKHSIAO/SpeakToInk-Releases/releases/download/v0.4.2/SpeakToInk-0.4.2-Mac-arm64.dmg)　｜　[下載 Windows x64](https://github.com/DKHSIAO/SpeakToInk-Releases/releases/download/v0.4.2/SpeakToInk-0.4.2-Windows-x64.exe)
+[下載 Mac（Apple Silicon）](https://github.com/DKHSIAO/SpeakToInk-Releases/releases/download/v0.4.3/SpeakToInk-0.4.3-Mac-arm64.dmg)　｜　[下載 Windows x64](https://github.com/DKHSIAO/SpeakToInk-Releases/releases/download/v0.4.3/SpeakToInk-0.4.3-Windows-x64.exe)
+
+**從 0.4.2 更新前，請先備份個人字典。** 有用詞請先按「稍後提醒」，到「個人字典」→「另存個人檔」存入文件資料夾。再到「離線使用與更新」→「檢查更新」→「立即更新」。重開後按「選擇備份檔」→「還原字典」。空字典可直接更新。
+
+本版改善 Mac 右側 Option 偵測，新增快捷鍵測試。口述時螢幕下方會顯示錄音音量、時間、語音辨識與文字整理進度。
 
 首次使用需連網取得約 2.3 GB 的 Whisper Small 和 Qwen3 1.7B 模型。預留 7 GB 空間。不需要另購 AI 訂閱或輸入 API 金鑰。安裝後可離線辨識中文及整理文字。
 
